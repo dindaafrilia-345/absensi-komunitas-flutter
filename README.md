@@ -40,17 +40,29 @@ Aplikasi ini dibuat sebagai tugas mata kuliah **Pemrograman Mobile**.
 ## 🗂️ Struktur Folder
 lib/
 ├── models/
+
 │ ├── member.dart
+
 │ └── attendance.dart
+
 ├── providers/
+
 │ ├── auth_provider.dart
+
 │ ├── member_provider.dart
+
 │ └── attendance_provider.dart
+
 ├── screens/
+
 │ ├── auth/
+
 │ ├── members/
+
 │ ├── attendance/
+
 │ └── home_screen.dart
+
 └── main.dart
 
 
@@ -80,3 +92,4 @@ Aplikasi ini menggunakan **Firestore Test Rules** untuk kebutuhan pengembangan d
 - Prodi: Sistem Informasi  
 - Fakultas: Sains dan Teknologi  
 - Universitas: UIN Imam Bonjol Padang
+
